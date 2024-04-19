@@ -1,0 +1,16 @@
+How about an introduction to programming group? Learn marketable skills, have fun, and work together with new friends.
+
+I suggest the [Learn Python 3](https://www.codecademy.com/learn/learn-python-3) course from the excellent online learning tool [Codecademy](https://www.codecademy.com). 
+
+## Expressions of Interest
+If you’re interested in joining the group, please add a comment on the [this discussion thread](https://github.com/NathanDigital/TechClub/discussions/7). You’ll need to join GitHub to do so.  
+
+## Why learn Python?
+Python is one of the most popular programming languages in the world, and consistently at the top of job listings. It’s used in every industry and the breadth of 3rd party libraries is legendary. From web development to back end to machine learning you can’t go wrong with Python. Also, the group facilitator has over a decade of experience working with Python, so they can always answer your gnarly questions.
+
+## Why on Codecademy?
+1. It’s completely free. There is a paid plan, but this only gives you a fancy certificate at the end. 
+1. The course runs in your browser, simplifying setup so you can get started learning straight away. 
+1. You can progress through their extensive library of more advanced topics and “skill paths” that collect multple courses if you want to continue learning.
+1. Codecademy is well regarded in industry and the later certificates and  will help you find work.
+ 
