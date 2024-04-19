@@ -3,7 +3,7 @@ How about an introduction to programming group? Learn marketable skills, have fu
 I suggest the [Learn Python 3](https://www.codecademy.com/learn/learn-python-3) course from the excellent online learning tool [Codecademy](https://www.codecademy.com). 
 
 ## Expressions of Interest
-If you’re interested in joining the group, please add a comment on the [this discussion thread](https://github.com/NathanDigital/TechClub/discussions/7). You’ll need to join GitHub to do so. Please read our [Working with Github](https://github.com/NathanDigital/TechClub/wiki/Working-with-GitHub) for a brief introduction and guide to using the platform.  
+If you’re interested in joining the group, please add a comment on the [this discussion thread](https://github.com/NathanDigital/TechClub/discussions/7). You’ll need to join GitHub to do so. Please read our [Working with GitHub](https://github.com/NathanDigital/TechClub/wiki/Working-with-GitHub) for a brief introduction and guide to using the platform.  
 
 ## Why learn Python?
 1. Python is one of the most popular programming languages in the world, and consistently at the top of job listings. 
