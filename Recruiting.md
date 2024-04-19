@@ -7,7 +7,7 @@ If you’re interested in joining the group, please add a comment on the [this d
 
 ## Why learn Python?
 1. Python is one of the most popular programming languages in the world, and consistently at the top of job listings. 
-It’s used in every industry and the breadth of 3rd party libraries is legendary. From web development to back end to machine learning you can’t go wrong with Python. 
+1. It’s used in every industry and the breadth of 3rd party libraries is legendary. From web development to back end to machine learning you can’t go wrong with Python. 
 1. Also, the group facilitator has over a decade of experience working with Python, so they can always answer your gnarly questions.
 
 ## Why on Codecademy?
