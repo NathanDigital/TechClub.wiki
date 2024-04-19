@@ -1,6 +1,7 @@
-How about an introduction to programming group? Learn marketable skills, have fun, and work together with new friends.
+# How about an introduction to programming group? 
+### Learn marketable skills, have fun, and work together with new friends.
 
-I suggest the [Learn Python 3](https://www.codecademy.com/learn/learn-python-3) course from the excellent online learning tool [Codecademy](https://www.codecademy.com). 
+I suggest the [Learn Python 3](https://www.codecademy.com/learn/learn-python-3) course from the excellent online learning tool [Codecademy](https://www.codecademy.com).  It has an estimated time to complete as 25 hours, based on averages of previous people taking the course.   
 
 ## Expressions of Interest
 If you’re interested in joining the group, please add a comment on the [this discussion thread](https://github.com/NathanDigital/TechClub/discussions/7). You’ll need to join GitHub to do so. Please read our [Working with GitHub](https://github.com/NathanDigital/TechClub/wiki/Working-with-GitHub) for a brief introduction and guide to using the platform.  
