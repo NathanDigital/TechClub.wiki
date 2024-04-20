@@ -1,5 +1,7 @@
 # Using the 3D printers @Makerspace 
 
+<img src="images/makerspace/MKSP_Long_Version.png" alt="Makerspace Logo" width="497" height="212"> 
+
 ## Safety
 1. **Do Not** touch the print nozzle! It's extremely hot and will burn your fingers.
 1. **Do Not** reach into the machine when it’s running! It can make unexpected fast movements and jam your fingers.
