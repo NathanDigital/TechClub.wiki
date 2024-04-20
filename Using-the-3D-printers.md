@@ -24,7 +24,7 @@
 1. The College charges by weight for the material and this price includes a percentage for use of the hardware too. 
 1. The slicer software tells you precisely how much filament you will use so you will know how much it will cost before you print it.
 
-## View the latest version of this document online
+## View the latest version of this guide online
 1. The TechClub wiki holds the latest version of this document at https://github.com/NathanDigital/TechClub/wiki/Using-the-3D-printers
 1. Click on the links to download the correct [flash print software](https://www.flashforge.com/product-detail/FlashPrint-slicer-for-flashforge-fdm-3d-printers) from the flashforge website. It’s free and available for Windows, Mac, and Linux. The latest version is 5.8.
   
