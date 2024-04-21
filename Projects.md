@@ -1,3 +1,0 @@
-![Swift Logo](https://github.com/NathanDigital/TechClub/blob/321413f940c3399343b9c52e5dc26fee481a9d88/images/programmingLogos/swift_100.png) Nathan is learning [Swift](https://www.swift.org/) with [Swift Data Collections](https://books.apple.com/au/book/develop-in-swift-data-collections/id1581183203)
-
-![hanger](https://github.com/NathanDigital/TechClub/blob/321413f940c3399343b9c52e5dc26fee481a9d88/images/projectPhotos/towel_rail_holder_2_by_nathan_100.JPG) Nathan made a towel rail holder on the 3D printer
