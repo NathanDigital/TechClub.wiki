@@ -1,6 +1,8 @@
 # How about an introduction to programming group? 
 ### Learn marketable skills, have fun, and work together with new friends.
 
+<img src="images/makerspace/MKSP_Long_Version.png" alt="Makerspace Logo" width="497" height="212"> 
+
 I suggest this [Learn Python 3](https://www.codecademy.com/learn/learn-python-3) course from the excellent online learning tool [Codecademy](https://www.codecademy.com).  It has an estimated time to complete as 25 hours, based on averages of previous people taking the course.   
 
 ## Expressions of Interest
