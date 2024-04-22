@@ -13,7 +13,6 @@ Obviously anyone is free to start the online course at any time, but if you’d 
 ## Why learn Python?
 1. Python is one of the most popular programming languages in the world, and consistently at the top of job listings. 
 1. It’s used in every industry and the breadth of 3rd party libraries is legendary. From web development to back end to machine learning you can’t go wrong with Python. 
-1. Also, the group facilitator has over a decade of experience working with Python, so they can always answer your gnarly questions.
 
 ## Why on Codecademy?
 1. It’s completely free. There is a paid plan, but this only gives you a fancy certificate at the end. 
@@ -22,5 +21,6 @@ Obviously anyone is free to start the online course at any time, but if you’d 
 1. Codecademy is well regarded in industry and the later certificates and  will help you find work as a developer if that’s what you’re looking for.
 
 ## Why with TechClub?
-TechClub meets every week at [MakerSpace](https://www.mncccmakerspace.org.au/) right here in Port Macquarie, so you can talk over your latest problems in person with other learners and make new friends. Please see [here for more details](https://github.com/NathanDigital/TechClub/blob/main/README.md#when-and-where).
+1. TechClub meets every week at [MakerSpace](https://www.mncccmakerspace.org.au/) right here in Port Macquarie, so you can talk over your latest problems in person with other learners and make new friends. Please see [here for more details](https://github.com/NathanDigital/TechClub/blob/main/README.md#when-and-where).
+1. The group facilitator has over a decade of experience working with Python, so they can always answer your gnarly questions.
  
