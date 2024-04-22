@@ -22,5 +22,5 @@ Obviously anyone is free to start the online course at any time, but if you’d 
 1. Codecademy is well regarded in industry and the later certificates and  will help you find work as a developer if that’s what you’re looking for.
 
 ## Why with TechClub?
-TechClub meets every week at [MakerSpace](https://www.mncccmakerspace.org.au/) right here in Port Macquarie, so you can talk over your latest problems in person with other learners. Please see [here](https://github.com/NathanDigital/TechClub/blob/main/README.md#when-and-where) for more details.
+TechClub meets every week at [MakerSpace](https://www.mncccmakerspace.org.au/) right here in Port Macquarie, so you can talk over your latest problems in person with other learners and make new friends. Please see [here for more details](https://github.com/NathanDigital/TechClub/blob/main/README.md#when-and-where).
  
