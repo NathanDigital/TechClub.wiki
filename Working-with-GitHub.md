@@ -17,8 +17,8 @@ The GitHub [code of conduct ](https://docs.github.com/en/site-policy/github-term
 
 ## What’s in a name?
 * Your GitHub username is associated with everything you post. 
-* While many full time developers post under their full name and make their GitHub profile an important part of their career, I recommend against this for privacy reasons. 
-* On the other hand I also recommend against a completely unrelated username like “Batman1984”. This will make it very hard for your real life friends to recognise your comments and contributions.
+* While many full time developers post under their full name and make their GitHub profile an important part of their career, we recommend against this for privacy reasons. 
+* On the other hand we also recommend against a completely unrelated username like “Batman1984”. This will make it very hard for your real life friends to recognise your comments and contributions.
 * Personally I feel like a username based on your first name only is a good compromise as you can see with my own GitHub username “NathanDigital”.
 * Yes you can change your name later. Almost everything follows your name change, but @mentions by users in the discussions section do not which may become confusing for those reading older discussions.  
 
