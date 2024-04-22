@@ -5,3 +5,4 @@
 1. Help out TechClub and MakerSpace by doing something from the [ToDo Page](https://github.com/NathanDigital/TechClub/wiki/ToDo)
 1. Print a statue of your favourite superhero
 1. Record a song in Studio A
+1. Build a 150g robot to compete in the ant weight robowars competition. Or obviously you could chose one of their bigger classes too!
