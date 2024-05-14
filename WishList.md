@@ -1,4 +1,4 @@
-If you would like to make a large or small donation, please contact [Makerspace](https://www.mncccmakerspace.org.au/contact)
+If you would like to make a large or small donation to TechClub, please contact [Makerspace](https://www.mncccmakerspace.org.au/contact)
 
 ## Soldering station
 1. Temperature controlled bench top soldering iron [example 1 $58](https://www.amazon.com.au/60W-Soldering-Station-Solder-Electronic/dp/B0BN1BG11V/ref=sr_1_5) / [example 2 $66](https://www.amazon.com.au/dp/B08PHWD6DW/ref=sspa_dk_detail_6) Must have adjustable temperature with digital display, and stable rack for storing the hot iron.
