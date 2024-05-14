@@ -19,7 +19,7 @@ If you would like to make a large or small donation to TechClub, please contact 
 ## Printing ASA filament (for outdoor use)
 265℃ Upgrade Nozzle Assembly for the Flashforge printers [example $55](https://cubictech.com.au/products/flashforge-adventurer-3-265-upgrade-nozzle-assembly) 
 
-## Tech Club would love to take other donations of...
+## TechClub would love to take other donations of...
 1. Leftover electronic components (resisters, capacitors, transistors, IC’s, switches, etc)
 1. Rolls of wire
 1. Tools 
