@@ -11,7 +11,6 @@ If you would like to make a large or small donation to TechClub, please contact 
 ## Tools
 1. Small tool kit [example $35](https://www.amazon.com.au/WORKPRO-Precision-Electronic-Screwdrivers-Tweezers/dp/B09ZPM4PGX/ref=sr_1_1_sspa)
 1. Multimeter [example $20](https://www.amazon.com.au/Electrical-Digital-Multimeter-Ohmmeter-Voltmeter/dp/B09SL2R81F/ref=pd_sbs_d_sccl_3_3/358-3552154-6030450)
-If you would like to make a big or small donation, please contact [Makerspace](https://www.mncccmakerspace.org.au/contact)
 
 ## Parts 
 1. M3-M4-M5 assorted screw set [example $20](https://www.amazon.com.au/FullFun-Button-Head-Assortment-Stainless/dp/B0CJ3G3XK2/ref=sr_1_2_sspa)
