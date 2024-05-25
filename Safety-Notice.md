@@ -16,5 +16,7 @@
 ## Safety for the soldering station
 1. Don’t burn your fingers or anything else with the soldering iron or heat gun
 
+## For more information on using the equipment, scan the codes below to see the guide online
+
 
 
