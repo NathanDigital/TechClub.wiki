@@ -1,15 +1,4 @@
-# Using the 3D printers @Makerspace 
-
 <img src="https://github.com/NathanDigital/TechClub/blob/b3df658ed8a8e4aa5ebdfccb77cf47ec7e3d7e6a/images/makerspace/MKSP_Long_Version.png" alt="Makerspace Logo" width="497" height="212"> 
-
-## Safety
-1. **Do Not** touch the print nozzle! It's extremely hot and will burn your fingers.
-1. **Do Not** reach into the machine when it’s running! It can make unexpected fast movements and jam your fingers.
-1. **Always** wait until the print head has cooled down before turning off the machine. Check the top right corner of the display is below 50c.
-1. **Always** use the official flashforge slicer software “flashprint” with the printer correctly set to “Adventurer 4 Series”.
-1. **Do not** use metal tools to scrape the print bed. The special coating on the print bed can be damaged like a teflon pan.
-
-**Failing to follow these rules can result in damage to the printer, or yourself!**
 
 ## Getting a good print
 1. Check the print temperature on the side of the filament roll and set the “extruder temperature” correctly. (in the middle if there’s a range)
