@@ -20,6 +20,7 @@
 
 ## 3D Print Costs
 1. The College charges by weight for the material and this price includes a percentage for use of the hardware too. 
+1. Failed, incorrect, and test prints are included in costing. It’s only fair if the material has been used. 
 1. The slicer software tells you precisely how much filament you will use so you will know how much it will cost before you print it.
 
 ## Using the Laser Cutter
