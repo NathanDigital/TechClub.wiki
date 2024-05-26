@@ -10,11 +10,11 @@
 1. Set the “Extruder Temperature” to the middle of the range shown on the side of your filament roll. Suggested filament print temp can differ even between colours or batches of the same filament, so check every time. 
 1. Click the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_slice.png) button
 1. Click the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_slice_preview.png) button to see the estimated print time and estimated material weight shown in top right.
-1. Click the “save to local” ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_save_to_local.png) button. Save the file to your USB thumb drive
-1. Transfer your sliced .gx file to the printer with your USB drive. (it must be formatted FAT32)
+1. Click the “save to local” ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_save_to_local.png) button. Save the file to your USB stick
+1. Transfer your sliced .gx file to the printer with your USB stick. (it must be formatted FAT32)
 1. Clean the print bed with isopropyl alcohol to remove finger grease or dust that can stop the print sticking properly.
 1. Start the print using the onscreen menus
-1. After the printer starts, you can safely remove your stick and it will keep printing.
+1. After the printer starts, you can safely remove your USB stick and it will keep printing.
 1. Always watch the first layer go down before walking away. 90% of failed prints fail at this stage and you should be ready to cancel the print if necessary. 
 1. Remove the metal print bed and gently flex it to un-stick your print. Always replace the print bed.
 
