@@ -9,7 +9,7 @@
 1. Set the “Platform Temperature" correctly for your type of filament (typically 55 for PLA)
 1. Set the “Extruder Temperature” to the middle of the range shown on the side of your filament roll. Suggested filament print temp can differ even between colours or batches of the same filament, so check every time. 
 1. Click the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_slice.png) button
-1. Click the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_slice_preview.png) button to see the estimated print time and estimated material weight shown in top right. Makerspace charges for material used by weight.
+1. Click the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_slice_preview.png) button to see the estimated print time and estimated material weight shown in top right.
 1. Click the “save to local” ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_save_to_local.png) button. Save the file to your USB thumb drive
 1. Transfer your sliced .gx file to the printer with your USB drive. (it must be formatted FAT32)
 1. Clean the print bed with isopropyl alcohol to remove finger grease or dust that can stop the print sticking properly.
