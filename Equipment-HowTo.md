@@ -1,8 +1,7 @@
 <img src="https://github.com/NathanDigital/TechClub/blob/b3df658ed8a8e4aa5ebdfccb77cf47ec7e3d7e6a/images/makerspace/MKSP_Long_Version.png" alt="Makerspace Logo" width="497" height="212"> 
 
 ## Using the 3D printers
-1. Click on the link to download the correct [flash print software](https://flashforge.com/pages/software-flashprint) from the flashforge website. It’s free and available for Windows, Mac, and Linux (but not phone or tablet). At the time of writing, the latest version is 5.8.
-1. Check the print temperature on the side of the filament roll and set the “extruder temperature” correctly. (in the middle if there’s a range)
+1. Click on the link to download the correct [flash print software](https://flashforge.com/pages/software-flashprint) from the flashforge website. It’s free and available for Windows, Mac, and Linux (but not phone or tablet). At the time of writing, the latest version is 5.8. This software will prepare your 3d print for the printer.
 1. Run the flashprint software, click the document icon in the top left and open your file to print.
 1. press the ![](https://github.com/NathanDigital/TechClub/blob/4327ff52bab7b338e89b63e4817d14bbd7873441/images/screenshots/flashprint_start_slicing.png) button at the top to see the settings pages.
 1. It’s best to use the slicer software defaults to start with, and change them carefully if required.
