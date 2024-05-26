@@ -24,9 +24,4 @@
 
 ## Using the Laser Cutter
 
-## View the latest version of this guide online
-1. The TechClub wiki holds the latest version of this document at https://github.com/NathanDigital/TechClub/wiki/Using-the-3D-printers
-
-
-  
    
